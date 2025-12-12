@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ultimate Premium Portfolio</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      background: #0a0a0a;
+      color: #ffffff;
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Neon Glow */
+    .glow {
+      text-shadow: 0 0 8px #00eaff, 0 0 18px #00eaff, 0 0 28px #00eaff;
+    }
+
+    /* Hero Section */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      text-align: center;
+    }
+
+    #hero h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+    }
+
+    .profile-pic {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #00eaff;
+      box-shadow: 0 0 15px #00eaff;
+    }
+
+    /* Glass Cards */
+    .glass {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 25px;
+      box-shadow: 0 0 15px rgba(0, 234, 255, 0.2);
+      transition: 0.3s;
+    }
+
+    .glass:hover {
+      box-shadow: 0 0 25px rgba(0, 234, 255, 0.5);
+      transform: translateY(-5px);
+    }
+
+    /* Section Titles */
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 40px;
+      text-shadow: 0 0 10px #00eaff;
+    }
+
+    footer {
+      padding: 20px;
+      margin-top: 40px;
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-dark navbar-expand-lg fixed-top" style="background:#000000c5;border-bottom:1px solid #00eaff;">
+    <div class="container">
+      <a class="navbar-brand glow" href="#hero" style="font-size:1.7rem;">MyPortfolio</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- HERO -->
+  <section id="hero">
+    <img src="YOUR_IMAGE.jpg" class="profile-pic mb-4" />
+    <h1 class="glow">Hey, I'm SANIYA</h1>
+    <p class="lead">Web Developer • Designer • Creative Thinker</p>
+    <a href="#projects" class="btn btn-info btn-lg mt-3">View My Work</a>
+  </section>
+
+
+  <!-- ABOUT -->
+  <section id="about" class="container mt-5">
+    <h2 class="section-title">About Me</h2>
+    <div class="glass">
+      <p>
+        Write a strong intro here.<br><br>
+        Example: "I'm a passionate developer specializing in creating beautiful and interactive digital experiences. I love building websites that are both visually appealing and highly functional."
+      </p>
+      <p><strong>Email:</strong> saniya123@gmail.com</p>
+      <p><strong>Location:</strong> Hubli</p>
+      <p><strong>LinkedIn:</strong> https://www.linkedin.com/feed/</p>
+    </div>
+  </section>
+
+
+  <!-- SKILLS -->
+  <section id="skills" class="container mt-5">
+    <h2 class="section-title">Skills</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="glass">Frontend Development</div></div>
+      <div class="col-md-4"><div class="glass">Backend Development</div></div>
+      <div class="col-md-4"><div class="glass">UI/UX & Design Thinking</div></div>
+    </div>
+  </section>
+
+
+  <!-- PROJECTS -->
+  <section id="projects" class="container mt-5">
+    <h2 class="section-title">Projects</h2>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="glass">
+          <h5>Project One</h5>
+          <p>Short description of the project.</p>
+          <a href="#" class="btn btn-info w-100">View</a>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="glass">
+          <h5>Project Two</h5>
+          <p>Short description of the project.</p>
+          <a href="#" class="btn btn-info w-100">View</a>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="glass">
+          <h5>Project Three</h5>
+          <p>Short description of the project.</p>
+          <a href="#" class="btn btn-info w-100">View</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ADD YOUR GITHUB LINKS HERE -->
+    <!-- Example:
+      <a href="https://github.com/your-repo" class="text-info">Project Link</a>
+    -->
+  </section>
+
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="container mt-5">
+    <h2 class="section-title">Experience</h2>
+    <div class="glass">
+      <ul>
+        <li>Internship at ABC Company</li>
+        <li>Freelance Web Developer</li>
+        <li>Hackathon Participant</li>
+      </ul>
+    </div>
+  </section>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="container mt-5 mb-5">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="glass">
+      <p>If you'd like to reach out, send an email:</p>
+      <p class="glow">saniya123@gmail.com</p>
+    </div>
+  </section>
+
+
+  <footer>
+    © 2025 Your Name — All Rights Reserved
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
